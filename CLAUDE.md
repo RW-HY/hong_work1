@@ -31,3 +31,14 @@ Existing notebooks are in `~/Desktop/hong_py/BTC/` (Bitcoin analysis) and `~/Des
 
 - **Markov Chain Analysis**: `~/Desktop/markov_chain_analysis.py` — automotive diagnostic/repair correlation using Markov Chains, HMMs, association rules, survival analysis.
 - **Bitcoin Trading Analysis**: `~/Desktop/hong_py/BTC/` — BTCUSDT Bollinger Bands %B backtesting via Binance API, date-stamped notebooks (e.g. `250921.ipynb`), Korean font configured for chart labels.
+
+## Coding Ground Rule
+
+- **Never Mocking**: Codes only properly working
+- **Never Over-Engineering**: Codes only exactly what I requested, not allowed arbitrary codes/over-engineering
+- **Naming Rule**: Straightforward name to understand the function
+- **Library**: Recommended to utilize up-to-date version
+
+## Answering Rule
+
+- **Answer Back To Given Inquries**: No connection to experience ahead, only answer back to given quries
